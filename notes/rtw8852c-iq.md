@@ -1,5 +1,7 @@
 # RTL8852C (rtw89, Wi-Fi 6) — does its firmware offer an IQ-streaming path like the 8822?
 
+> **Hardware update, 2026-12-13.** [Live RTL8852CU results](rtw8852cu-bench.md) confirm triggered dual-path ADC I/Q and USB scope reports. The scope tests showed gaps. Continuous streaming remains unverified. The earlier static analysis below predates these measurements.
+
 Read-only static analysis of the official linux-firmware image, aimed at the one
 question: can an RTL8852C be turned into a raw-IQ receiver the way wifi-sdr does
 the 8822B/8822C? **Short answer: not by the same method, and nothing in the

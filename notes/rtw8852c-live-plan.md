@@ -1,5 +1,7 @@
 # RTL8852CU — live on-device exploration plan (handoff to the on-host session)
 
+> **Hardware update, 2026-12-13.** [Live RTL8852CU results](rtw8852cu-bench.md) confirm triggered dual-path ADC I/Q and USB scope reports. The scope tests showed gaps. Continuous streaming remains unverified. The earlier plan below predates these measurements.
+
 Context: a Claude session with root on the TX50UH host reports the adapter live —
 `35bc:0101` RTL8852CU (TP-Link Archer TX50U), USB3 5000M, bound to in-kernel
 `rtw89_8852cu`, firmware v0.27.129.4. This is the read-only plan and exact command
